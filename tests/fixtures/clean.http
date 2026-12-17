@@ -1,0 +1,5 @@
+GET / HTTP/1.1
+Host: example.com
+User-Agent: baysoz-h1desync-test/0.1.0
+Accept: */*
+
