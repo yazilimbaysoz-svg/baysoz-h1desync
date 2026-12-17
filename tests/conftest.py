@@ -1,3 +1,4 @@
+# Built by Baysöz Labs <baysozlabs@proton.me>.
 import sys
 from pathlib import Path
 
